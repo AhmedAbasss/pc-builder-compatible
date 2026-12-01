@@ -6,8 +6,19 @@ Extracted from the PC builder of the [Feesha](https://feesha.net) store.
 
 ## Install
 
+Not on npm yet. Until then, build it from this repository:
+
 ```sh
-npm install pc-builder-compatible
+git clone https://github.com/AhmedAbasss/pc-builder-compatible.git
+cd pc-builder-compatible
+npm install
+npm run build
+```
+
+Then add it to your project by path:
+
+```sh
+npm install ../path/to/pc-builder-compatible
 ```
 
 ## Use
