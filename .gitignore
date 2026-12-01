@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+# local planning notes (contain private paths), never published
+PLAN.md
